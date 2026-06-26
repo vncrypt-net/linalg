@@ -1,0 +1,9 @@
+jupyter-book
+sphinx
+sphinx-proof
+sphinx-exercise
+sphinx_togglebutton
+sphinx_design
+sphinxcontrib.bibtex
+ghp-import
+furo
